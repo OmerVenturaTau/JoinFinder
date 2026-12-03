@@ -50,3 +50,13 @@ Graph interpretation:
   not direct OCR/text matches.
 
 Generated `.html` files in this folder are snapshots, not library code.
+
+## Historical graph sensitivity
+
+The revision evaluated 42 configurations across cosine thresholds 0.60 to
+0.85 and support values 1, 2, 3, 4, 5, 6, and 8. It used cosine 0.70 and
+minimum manuscript-level support four as the reference configuration. These
+settings prioritize candidate joins for expert review. Same-manuscript and
+same-shelfmark retrieval measure catalog recovery. The blinded cross-catalog
+precision audit remains pending, and the full machine-readable sweep has not
+been verified in this checkout.

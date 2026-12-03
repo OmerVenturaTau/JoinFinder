@@ -106,3 +106,16 @@ representation. To explicitly test local visual tile descriptors instead,
 use `--input-mode tiles`; in that optional mode, `--pooling mean_std` creates a
 1536-D pooled representation without a learned adapter. `--input-mode` does
 not affect AlephBERT because its source is the OCR XML rather than image pixels.
+
+## Revision baseline comparisons
+
+The commands and artifacts above document repository baseline runs, including
+frozen features and cross-entropy training. The revision discussion describes
+additional manuscript-adapted ArcFace runs with checkpoint selection by
+source-validation retrieval mAP. ConvNeXt-Tiny and DINOv2 ViT-B/14 were
+fine-tuned end to end using ArcFace, OCR-derived TextBlock regions, and 12 epochs
+per stage on the same source partitions. The response reports seeds 42 and 43.
+Reproducing those runs requires their effective
+configurations, stage and seed records, and checkpoints. The Stage 2 DINOv2
+corpus comparison uses an equal-stage checkpoint. NeoMME and GME did not
+undergo equivalent manuscript-specific adaptation.

@@ -8,9 +8,11 @@ Loss modules used by the active training loop.
   losses, and latent regularization. Geniza contrastive loss is orchestrated from
   `main.py`/`train/trainer.py` when enabled in config.
 
-Current default in `config/loss.json`: ArcFace is enabled, CE is disabled,
-auxiliary tile/glyph losses are enabled, word auxiliary loss is zero because the
-word modality is disabled by default.
+Current defaults in [loss.json](../config/loss.json) enable ArcFace and disable
+cross-entropy. The configured tile and glyph auxiliary coefficients are 0.10 and
+0.30. The word coefficient starts at 0.05, with two full-weight epochs and
+decay ending at epoch five. The word branch is enabled in the current
+[architecture configuration](../config/model_architecture.json).
 
 Role in the page-to-clustering pipeline:
 

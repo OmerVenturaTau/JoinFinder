@@ -47,3 +47,12 @@ Page-to-clustering workflow:
 This folder is therefore downstream of extraction, masking, augmentation choices
 from training, and model architecture. Projection should use eval-style transforms
 only; introducing train-time augmentation here would make clustering unstable.
+
+## Historical timing scope
+
+The revision records 11.39 hours to embed 470,912 pages with four NVIDIA A40
+GPUs, including preprocessing, loading, and storage. Upstream OCR generation
+was timed outside this measurement. Exact top-10 retrieval took 23.12 hours on
+one GPU. Its model is unspecified in the response. These measurements describe
+the historical run. Record the checkpoint, corpus, hardware, and timing scope
+when comparing a new run.

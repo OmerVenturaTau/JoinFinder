@@ -9,6 +9,11 @@ JSON configuration fragments loaded by `system.py`.
 3. `training.json`
 4. `loss.json`
 
+These files describe the current defaults. For historical comparisons, use the
+effective configuration associated with each checkpoint. The independently
+trained historical word-branch comparison also changed other implementation
+details, so its scores cannot isolate the effect of enabling words.
+
 The merged config is validated at import time by
 `system.validate_runtime_config()`. A bad value should fail early before training
 or projection starts.
