@@ -43,6 +43,26 @@ sets:
 | GME-Qwen2-VL-2B | Native joint image/OCR | TextBlock polygon + OCR | 0.20 | 0.18 | 0.40 | 0.52 |
 | **JoinFinder** | **Proposed model** | **Tiles + glyphs + OCR** | **0.46** | **0.56** | **0.68** | **0.73** |
 
+## Reproducibility
+
+- [Corpus projection and retrieval](aftertune/README.md) records the workflow
+  and timing scope. [Graph analysis](results_analysis/clusters/README.md)
+  records the historical sensitivity settings and how to interpret the graph.
+
+- [Dataset metadata](databases/README.md) identifies the source split and
+  catalog metadata distributed with the code. Training and rerunning retrieval
+  require access to the corresponding images, ALTO XML, and any database tables
+  used by the selected workflow. The checkpoint paths in the examples are placeholders.
+- [Benchmark inputs and evaluation](results_analysis/test_set/README.md) documents
+  the tracked expert-benchmark manifest and pairwise evaluator.
+- [Configuration](config/README.md) describes current defaults. Record the commit,
+  checkpoint, effective configuration, data split, and OCR filters for each run.
+  Historical results may use different settings.
+- [Baseline comparisons](baselines/baseline_comparisons_README.md) documents the
+  available baseline runs. The comparison table above records the existing
+  repository results. The manuscript-adapted visual comparisons discussed in
+  the revision require their run-specific configurations and artifacts.
+
 ## Run The Main Process
 
 Run commands from the repository root. Training is driven by `main.py`, with
